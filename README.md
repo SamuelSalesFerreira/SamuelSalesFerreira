@@ -20,9 +20,9 @@
 
 | Project | What it is | Status |
 |---|---|---|
-| **AI Camera System** | Cameras send frames to an AI pipeline that detects vehicles, reads plates and estimates speed. Results show up in a web/mobile dashboard. | 🚧 In progress |
-| **Portable Coding AI** | A local coding assistant that runs from a USB drive, with no install and no cloud. | 🚧 In progress |
-| **Roblox Simulator** | A simulator game built with Claude as a coding partner. | 🚧 In progress |
+| **Salesforce MCP Server** | An MCP server that lets Claude query a Salesforce org (SOQL, describe objects, read records) through natural language. | 🛠️ Next up |
+| **Salesforce Docs Assistant (RAG + evals)** | Q&A over Salesforce developer docs with the Claude API, plus an eval set that measures retrieval quality and answer accuracy. | 🛠️ Next up |
+| **tiny-gpt-ptbr** | A small GPT built from scratch in PyTorch and trained on Portuguese text on a single RTX 3060, with notes explaining every part. | 🛠️ Next up |
 
 ### Certifications
 
