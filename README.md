@@ -1,8 +1,8 @@
 # Hi, I'm Samuel 👋
 
-**Salesforce Developer (Platform Developer I) moving into AI engineering**: building agents and LLM apps, and learning how models work from the ground up.
+**Salesforce Developer (Platform Developer I)** who builds with AI: Agentforce, the Claude API and LLM agents, with a strong interest in how models work under the hood.
 
-📍 SP, Brazil · 🇧🇷 Portuguese / 🇺🇸 English
+📍 SP, Brazil · Portuguese (native) / English (advanced)
 
 ---
 
