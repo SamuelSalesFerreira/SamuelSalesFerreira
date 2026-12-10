@@ -22,13 +22,6 @@
 
 **Tools:** `Git` `GitHub` `VS Code` `Salesforce CLI` `Postman`
 
-### Projects
-
-| Project | What it is | Status |
-|---|---|---|
-| **Salesforce Docs Assistant (RAG + evals)** | Q&A over Salesforce developer docs with the Claude API, plus an eval set that measures retrieval quality and answer accuracy. | 🛠️ Next up |
-| **tiny-gpt-ptbr** | A small GPT built from scratch in PyTorch and trained on Portuguese text on a single RTX 3060, with notes explaining every part. | 🛠️ Next up |
-
 ### Certifications
 
 - Salesforce Certified **Platform Developer I**
