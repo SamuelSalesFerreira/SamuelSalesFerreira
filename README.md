@@ -4,6 +4,9 @@
 
 📍 SP, Brazil · Portuguese (native) / English (advanced)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuelsalesf/)
+[![Trailhead](https://img.shields.io/badge/Trailhead-00A1E0?logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/samuelsalesferreira)
+
 ---
 
 ### 🚀 Featured project
