@@ -27,9 +27,9 @@
 
 ### Tech
 
-**Salesforce:** `Apex` `LWC` `Aura` `SOQL` `SOSL` `Flows` `Agentforce` `Agent Script` `Flosum` `Salesforce CLI`
+**Salesforce:** `LWC` `Aura` `SOQL` `SOSL` `Flows` `Agentforce` `Agent Script` `Flosum` `Salesforce CLI`
 
-**Languages:** `Java` `JavaScript` `TypeScript` `Python` `PHP` `SQL` `HTML` `CSS`
+**Languages:** `Apex` `Java` `JavaScript` `TypeScript` `Python` `PHP` `SQL` `HTML` `CSS`
 
 **AI:** `Claude API` `Agentforce Agent API` `MCP` `RAG` `PyTorch` `Claude Code`
 
