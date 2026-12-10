@@ -6,21 +6,31 @@
 
 ---
 
+### 🚀 Featured project
+
+**[Agentforce WhatsApp Bridge](https://github.com/SamuelSalesFerreira/agentforce-whatsapp-bridge)**: talk to an Agentforce agent on WhatsApp, without the Digital Engagement license.
+
+- Open-source bridge between the **WhatsApp Cloud API** and the **Agentforce Agent API** (Python, FastAPI)
+- Demo store agent written in **Agent Script**, backed by an invocable **Apex** action (96% test coverage)
+- Security by design: customers only see their own orders; identity comes from the signed WhatsApp webhook, never from the chat
+
+`Agentforce` `Agent Script` `Apex` `Agent API` `Python` `WhatsApp Cloud API`
+
 ### What I do
 
 - **Salesforce development**: Sales Cloud, Service Cloud, Apex, LWC, SOQL, integrations and **Agentforce**. Release management with **Flosum**.
 - **AI in real projects**: agents, tool use, MCP and RAG with the Claude API, plus AI-assisted development with Claude Code.
-- **Under the hood**: neural networks, transformers and fine-tuning in PyTorch, because knowing how models work makes the solutions built on them better.
+- **Under the hood**: studying neural networks, transformers and fine-tuning in PyTorch, because knowing how models work makes the solutions built on them better.
 
 ### Tech
 
-**Salesforce:** `Apex` `LWC` `Aura` `SOQL` `SOSL` `Flows` `Agentforce` `Flosum`
+**Salesforce:** `Apex` `LWC` `Aura` `SOQL` `SOSL` `Flows` `Agentforce` `Agent Script` `Flosum` `Salesforce CLI`
 
-**Languages:** `Java` `JavaScript` `TypeScript` `Python` `PHP` `HTML` `CSS` `SQL` `XML` `JSON`
+**Languages:** `Java` `JavaScript` `TypeScript` `Python` `PHP` `SQL` `HTML` `CSS`
 
-**AI:** `Claude API` `MCP` `RAG` `PyTorch` `Claude Code`
+**AI:** `Claude API` `Agentforce Agent API` `MCP` `RAG` `PyTorch` `Claude Code`
 
-**Tools:** `Git` `GitHub` `VS Code` `Salesforce CLI` `Postman`
+**Tools:** `Git` `GitHub` `VS Code` `Postman` `FastAPI`
 
 ### Certifications
 
