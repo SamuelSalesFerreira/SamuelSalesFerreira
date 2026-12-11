@@ -1,8 +1,6 @@
 <img src="assets/banner.png" alt="Samuel Sales Ferreira, Salesforce Developer" width="100%">
 
-# Hi, I'm Samuel 👋
-
-**Salesforce Developer (Platform Developer I)** who builds with AI: Agentforce, the Claude API and LLM agents, with a strong interest in how models work under the hood.
+**Salesforce Developer (Platform Developer I)** building on the Salesforce platform with Apex, LWC, Flows and integrations, and bringing AI into real projects with Agentforce and the Claude API.
 
 📍 SP, Brazil · Portuguese (native) / English (advanced)
 
@@ -13,13 +11,14 @@
 
 ### 🚀 Featured project
 
-**[Agentforce WhatsApp Bridge](https://github.com/SamuelSalesFerreira/agentforce-whatsapp-bridge)**: talk to an Agentforce agent on WhatsApp, without the Digital Engagement license.
+**[Agentforce WhatsApp Bridge](https://github.com/SamuelSalesFerreira/agentforce-whatsapp-bridge)**: demo an Agentforce agent on WhatsApp in minutes, with your own phone and no channel setup.
 
-- Open-source bridge between the **WhatsApp Cloud API** and the **Agentforce Agent API** (Python, FastAPI)
-- Demo store agent written in **Agent Script**, backed by an invocable **Apex** action (96% test coverage)
-- Security by design: customers only see their own orders; identity comes from the signed WhatsApp webhook, never from the chat
+- Bridge between WhatsApp (self-hosted **WAHA**, or a Meta Cloud API test number) and the **Agentforce Agent API** (Python, FastAPI)
+- Store agent in **Agent Script** backed by an invocable **Apex** action (96% coverage); 24 pytest tests with CI
+- Customers only see their own orders: identity comes from WhatsApp, never from the chat, and the agent refuses manipulation attempts
+- Built for pre-sales demos and PoCs; production goes through Salesforce's native WhatsApp channel
 
-`Agentforce` `Agent Script` `Apex` `Agent API` `Python` `WhatsApp Cloud API`
+`Apex` `Agent Script` `Agent API` `Python` `FastAPI` `WAHA` `Docker`
 
 ### What I do
 
@@ -35,7 +34,7 @@
 
 **AI:** `Claude API` `Agentforce Agent API` `MCP` `RAG` `PyTorch` `Claude Code`
 
-**Tools:** `Git` `GitHub` `VS Code` `Postman` `FastAPI`
+**Tools:** `Git` `GitHub` `Docker` `VS Code` `Postman` `FastAPI`
 
 ### Certifications
 
