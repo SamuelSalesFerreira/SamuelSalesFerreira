@@ -9,7 +9,7 @@
 
 ---
 
-### 🚀 Featured project
+### 🚀 Featured projects
 
 **[Agentforce WhatsApp Bridge](https://github.com/SamuelSalesFerreira/agentforce-whatsapp-bridge)**: demo an Agentforce agent on WhatsApp in minutes, with your own phone and no channel setup.
 
@@ -20,11 +20,20 @@
 
 `Apex` `Agent Script` `Agent API` `Python` `FastAPI` `WAHA` `Docker`
 
+**[Neural Network from Scratch](https://github.com/SamuelSalesFerreira/neural-network-from-scratch)**: draw a digit and watch a neural network learn to read it, live in your browser. **[Try it →](https://samuelsalesferreira.github.io/neural-network-from-scratch/)**
+
+- Backpropagation and the Adam optimizer in plain **TypeScript**, with no machine learning libraries
+- Goes from random guessing to about 93% accuracy on unseen MNIST digits in 10 epochs
+- Shows neurons firing, what each one learned and the loss curve while it trains in a Web Worker
+- Every gradient of a small test network is checked against its numerical derivative; tests and deploy run on each push
+
+`TypeScript` `Backpropagation` `MNIST` `Canvas` `Web Workers` `GitHub Actions`
+
 ### What I do
 
 - **Salesforce development**: Sales Cloud, Service Cloud, Apex, LWC, SOQL, integrations and **Agentforce**. Release management with **Flosum**.
 - **AI in real projects**: agents, tool use, MCP and RAG with the Claude API, plus AI-assisted development with Claude Code.
-- **Under the hood**: studying neural networks, transformers and fine-tuning in PyTorch, because knowing how models work makes the solutions built on them better.
+- **Under the hood**: studying neural networks ([built one from scratch](https://github.com/SamuelSalesFerreira/neural-network-from-scratch)), transformers and fine-tuning in PyTorch, because knowing how models work makes the solutions built on them better.
 
 ### Tech
 
@@ -34,7 +43,7 @@
 
 **AI:** `Claude API` `Agentforce Agent API` `MCP` `RAG` `PyTorch` `Claude Code`
 
-**Tools:** `Git` `GitHub` `Docker` `VS Code` `Postman` `FastAPI`
+**Tools:** `Git` `GitHub` `Docker` `GitHub Actions` `VS Code` `Postman` `FastAPI`
 
 ### Certifications
 
