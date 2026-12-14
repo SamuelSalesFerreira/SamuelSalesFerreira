@@ -53,4 +53,4 @@
 
 ### Education
 
-- 🎓 B.A. in Information Systems (in progress)
+- 🎓 B.S. in Information Systems (in progress)
